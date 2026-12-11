@@ -38,7 +38,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.8a75d0764d.css">
+<link rel="stylesheet" href="css/app.261a0fd905.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -91,12 +91,21 @@
     <ion-card class="stage"><ion-card-content>
       <div class="head"><h3 id="mTitle">—</h3><span class="muted" id="mLike"></span></div>
       <figure class="mphoto" id="mPhoto" hidden><img alt="" width="160" height="160" loading="lazy"><figcaption></figcaption></figure>
+      <div id="specimenTools" class="studio-panel" hidden>
+        <div class="studio-controls"><label>Визуализация <select id="studioMode"><option value="real">Реалистичный</option><option value="shaded">Затенённый</option><option value="line">Линейный рисунок</option><option value="blocks">Блоки Гаюи</option><option value="inside">Структура</option></select></label><button class="chip" type="button" id="quartzExample">Кварц · SiO₂</button></div>
+        <div id="studioSurface" class="studio-controls"><label>Блеск <select id="facetFinish"><option value="auto">По модели</option><option value="vitreous">Стеклянный</option><option value="metal">Металлический</option><option value="matte">Матовый</option></select></label><label id="studioOpacity">Непрозрачность <input id="facetOpacity" type="range" min="15" max="100" step="5" value="100"><output id="opacityValue" for="facetOpacity">100%</output></label></div>
+        <label id="studioSampling" hidden>Ячеек по ширине <input id="sampleDensity" type="range" min="3" max="8" value="5"><output id="densityValue" for="sampleDensity">5</output></label>
+        <div id="studioCompanion" class="studio-controls" hidden><label>Внутреннее строение <select id="insideMode"><option value="atoms">Шары и стержни</option><option value="poly">Координационные полиэдры</option><option value="packing">Сферическая модель</option><option value="wire">Каркас</option></select></label><label><input id="linkedViews" type="checkbox" checked>Вращать вместе</label><label id="handControl" hidden><input id="oppositeHand" type="checkbox">Сравнить энантиоморфы</label></div>
+      </div>
+      <div id="studioPair">
       <div class="cview main"><svg class="cv-back" viewBox="-100 -100 200 200" aria-hidden="true"></svg><canvas class="cv-gl" data-own="1" aria-hidden="true"></canvas><svg id="view" class="cv-front" viewBox="-100 -100 200 200" role="img" aria-label="Вращаемая модель кристалла"></svg><div class="vtools" role="group" aria-label="Управление видом">
         <button type="button" class="vt" id="vtIn" aria-label="Приблизить" title="Приблизить"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
         <button type="button" class="vt" id="vtOut" aria-label="Отдалить" title="Отдалить"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M7.5 10.5h6"/></svg></button>
         <button type="button" class="vt" id="vtSpin" aria-pressed="false" aria-label="Автоповорот" title="Автоповорот"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 11-2.3-5.6M20 4v5h-5"/></svg></button>
+        <button type="button" class="vt" id="vtReset" aria-label="Исходное положение" title="Исходное положение"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a9 9 0 1 1 1 9M3 4v5h5"/><path d="m9 10 3-2 4 2v5l-4 2-3-2z"/></svg></button>
         <button type="button" class="vt" id="vtFull" aria-pressed="false" aria-label="Во весь экран" title="Во весь экран"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       </div></div>
+      <figure id="companionScene" hidden></figure></div><p id="sampleInfo" class="muted small" hidden></p>
       <div class="form-controls"><ion-toggle id="tColors" justify="space-between">Раскрасить простые формы</ion-toggle><details id="formInspector"></details></div>
       <div class="views" id="views" role="group" aria-label="Стандартные положения модели"></div>
       <p class="muted small rothint">Модель поворачивается в любую сторону без ограничений. Двумя пальцами (или мышью с клавишей Shift) — вокруг оси взгляда.</p>
@@ -155,6 +164,6 @@
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
 <script type="module" src="lib/material/buttons.js"></script>
-<script defer src="js/app.e021bc0aa6.js"></script>
+<script defer src="js/app.04c83b6711.js"></script>
 </body>
 </html>
