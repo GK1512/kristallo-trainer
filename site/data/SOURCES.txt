@@ -1,0 +1,9 @@
+Space group settings and operations: Gemmi 0.7.5, spacegroup_table().
+Point group Schoenflies symbols: NabKh/Crystal-Symmetry-Tutorial, data/point_groups.csv (MIT).
+Peak database: calculated Cu Kα reference lines from the trainer's unit cells,
+not measured powder intensities. Rebuild with node tools/build-peaks.js.
+cod-index.json contains short lists of public COD entry identifiers and formulas for
+teaching minerals. These support direct download when a browser cannot read live
+cross-origin search results. The entered query also links to the full COD search.
+The ffurlanf/xrd-pro repository was unavailable (GitHub 404). The SQLite index here
+uses locally calculated teaching patterns and the matching logic in xrd.js.

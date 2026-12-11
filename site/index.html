@@ -37,7 +37,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.b977121221.css">
+<link rel="stylesheet" href="css/app.b01544beee.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -98,6 +98,10 @@
       </div></div>
       <div class="views" id="views" role="group" aria-label="Стандартные положения модели"></div>
       <p class="muted small rothint">Модель поворачивается в любую сторону без ограничений. Двумя пальцами (или мышью с клавишей Shift) — вокруг оси взгляда.</p>
+      <div class="scene-actions" id="sceneActions" hidden>
+        <button class="chip" type="button" id="xyLock" aria-pressed="false">Фиксация X/Y</button>
+        <md-filled-tonal-button id="exportStl">STL ↓</md-filled-tonal-button>
+      </div>
       <div class="lockbox" id="lockBox"></div>
       <ion-list class="toggles" lines="none">
         <ion-item><ion-toggle id="tAxes" justify="space-between">Оси симметрии</ion-toggle></ion-item>
@@ -105,7 +109,7 @@
         <ion-item><ion-toggle id="tCoords" justify="space-between">Оси X, Y, Z</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tLabels" justify="space-between">Символы граней</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tColors" justify="space-between">Раскрасить простые формы</ion-toggle></ion-item>
-        <ion-item><ion-toggle id="tGlass" justify="space-between">Прозрачная</ion-toggle></ion-item>
+        <ion-item><ion-toggle id="tGlass" justify="space-between">Рентгеновский вид</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tSyng" justify="space-between" checked>Цвет по сингонии</ion-toggle></ion-item>
       </ion-list>
       <div class="synglegend" id="syngLegend" aria-label="Цвета сингоний"></div>
@@ -138,17 +142,18 @@
 </ion-content>
 <ion-footer class="tabfoot">
 <ion-tab-bar id="tabbar" class="tabbar" selected-tab="models" aria-label="Разделы приложения">
-  <ion-tab-button tab="models" data-go="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l7 4 7-4"/></svg><ion-label>Модели</ion-label></ion-tab-button>
+  <ion-tab-button tab="models" data-go="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l7 4 7-4"/></svg><ion-label><span class="legacy-nav">Модели</span><span class="new-nav">Обзор</span></ion-label></ion-tab-button>
   <ion-tab-button tab="structs" data-go="structs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l10 0M7 8l5 9M17 8l-5 9"/><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/></svg><ion-label>Структуры</ion-label></ion-tab-button>
-  <ion-tab-button tab="exam" data-go="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><ion-label>Контрольная</ion-label></ion-tab-button>
-  <ion-tab-button tab="theory" data-go="theory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg><ion-label>Теория</ion-label></ion-tab-button>
-  <ion-tab-button tab="lab" data-go="lab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></svg><ion-label>Лаборатория</ion-label></ion-tab-button>
+  <ion-tab-button tab="exam" data-go="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><ion-label><span class="legacy-nav">Контрольная</span><span class="new-nav">Викторина</span></ion-label></ion-tab-button>
+  <ion-tab-button tab="theory" data-go="theory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg><ion-label><span class="legacy-nav">Теория</span><span class="new-nav">Справочные материалы</span></ion-label></ion-tab-button>
+  <ion-tab-button tab="lab" data-go="lab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></svg><ion-label><span class="legacy-nav">Лаборатория</span><span class="new-nav">Инструменты</span></ion-label></ion-tab-button>
   <ion-tab-button tab="progress" data-go="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><ion-label>Прогресс</ion-label></ion-tab-button>
 </ion-tab-bar>
 </ion-footer>
 </ion-app>
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
-<script defer src="js/app.ee96b84d29.js"></script>
+<script type="module" src="lib/material/buttons.js"></script>
+<script defer src="js/app.7769ee01f6.js"></script>
 </body>
 </html>

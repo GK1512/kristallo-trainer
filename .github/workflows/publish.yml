@@ -31,15 +31,21 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      - name: Stage signed APK in a draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: build-${{ steps.v.outputs.n }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --draft --title "Сборка ${TAG#build-}" --notes "Android APK"
+          fi
+          if [[ "$(gh release view "$TAG" --json isDraft --jq .isDraft)" == true ]]; then
+            gh release upload "$TAG" kristallo-trainer.apk --clobber
+          fi
       - id: deployment
         uses: actions/deploy-pages@v4
-      - uses: softprops/action-gh-release@v2
-        with:
-          tag_name: build-${{ steps.v.outputs.n }}
-          name: Сборка ${{ steps.v.outputs.n }}
-          make_latest: true
-          body: |
-            Скачайте файл **kristallo-trainer.apk** ниже и откройте его на телефоне.
-            Постоянная ссылка на последнюю версию:
-            https://github.com/${{ github.repository }}/releases/latest/download/kristallo-trainer.apk
-          files: kristallo-trainer.apk
+      - name: Publish verified APK after Pages deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: build-${{ steps.v.outputs.n }}
+        run: gh release edit "$TAG" --draft=false --latest
