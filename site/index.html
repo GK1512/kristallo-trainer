@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<script src="locales/load.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3558A8">
 <meta name="description" content="Тренажёр по кристаллографии: модели кристаллов, симметрия, проекция, простые формы и символы граней по учебнику Е. Н. Завьялова (МГРИ).">
@@ -37,7 +38,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.b01544beee.css">
+<link rel="stylesheet" href="css/app.8a75d0764d.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -62,7 +63,7 @@
   <ion-toolbar color="primary">
     <div slot="start" class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 5v10l-8 5-8-5V7z"/><path d="M4 7l8 5 8-5M12 12v10"/></svg><span><b>Кристаллы</b><small class="sub">тренажёр по кристаллографии</small></span></div>
     <div slot="end" class="topctl">
-      <ion-segment id="langSeg" value="ru" aria-label="Язык" class="langseg"><ion-segment-button value="ru"><ion-label>RU</ion-label></ion-segment-button><ion-segment-button value="en"><ion-label>EN</ion-label></ion-segment-button></ion-segment>
+      <select id="langSeg" aria-label="Язык"><option translate="no" value="en">English</option><option translate="no" value="ru">Русский</option><option translate="no" value="zh">简体中文</option><option translate="no" value="de">Deutsch</option><option translate="no" value="fr">Français</option><option translate="no" value="es">Español</option><option translate="no" value="ja">日本語</option><option translate="no" value="it">Italiano</option><option translate="no" value="pt">Português</option></select>
       <ion-button id="setBtn" fill="clear" aria-label="Настройки" title="Настройки"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg></ion-button>
       <ion-button id="fbBtn" fill="clear" aria-label="Сообщить об ошибке" title="Сообщить об ошибке"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3M12 13.5v.01"/></svg></ion-button>
       <ion-button id="themeBtn" fill="clear" aria-label="Тема оформления"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span id="themeTxt">Тема: авто</span></ion-button>
@@ -96,10 +97,11 @@
         <button type="button" class="vt" id="vtSpin" aria-pressed="false" aria-label="Автоповорот" title="Автоповорот"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 11-2.3-5.6M20 4v5h-5"/></svg></button>
         <button type="button" class="vt" id="vtFull" aria-pressed="false" aria-label="Во весь экран" title="Во весь экран"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
       </div></div>
+      <div class="form-controls"><ion-toggle id="tColors" justify="space-between">Раскрасить простые формы</ion-toggle><details id="formInspector"></details></div>
       <div class="views" id="views" role="group" aria-label="Стандартные положения модели"></div>
       <p class="muted small rothint">Модель поворачивается в любую сторону без ограничений. Двумя пальцами (или мышью с клавишей Shift) — вокруг оси взгляда.</p>
       <div class="scene-actions" id="sceneActions" hidden>
-        <button class="chip" type="button" id="xyLock" aria-pressed="false">Фиксация X/Y</button>
+        <div id="rotationModes" role="group" aria-label="Режим вращения"><button type="button" class="chip" data-turn="" aria-pressed="true">Свободно</button><button type="button" class="chip" data-turn="x" aria-pressed="false">X</button><button type="button" class="chip" data-turn="y" aria-pressed="false">Y</button><button type="button" class="chip" data-turn="xy" id="xyLock" aria-pressed="false">X/Y</button></div>
         <md-filled-tonal-button id="exportStl">STL ↓</md-filled-tonal-button>
       </div>
       <div class="lockbox" id="lockBox"></div>
@@ -108,7 +110,6 @@
         <ion-item><ion-toggle id="tPlanes" justify="space-between">Плоскости</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tCoords" justify="space-between">Оси X, Y, Z</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tLabels" justify="space-between">Символы граней</ion-toggle></ion-item>
-        <ion-item><ion-toggle id="tColors" justify="space-between">Раскрасить простые формы</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tGlass" justify="space-between">Рентгеновский вид</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tSyng" justify="space-between" checked>Цвет по сингонии</ion-toggle></ion-item>
       </ion-list>
@@ -144,7 +145,7 @@
 <ion-tab-bar id="tabbar" class="tabbar" selected-tab="models" aria-label="Разделы приложения">
   <ion-tab-button tab="models" data-go="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l7 4 7-4"/></svg><ion-label><span class="legacy-nav">Модели</span><span class="new-nav">Обзор</span></ion-label></ion-tab-button>
   <ion-tab-button tab="structs" data-go="structs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l10 0M7 8l5 9M17 8l-5 9"/><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/></svg><ion-label>Структуры</ion-label></ion-tab-button>
-  <ion-tab-button tab="exam" data-go="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><ion-label><span class="legacy-nav">Контрольная</span><span class="new-nav">Викторина</span></ion-label></ion-tab-button>
+  <ion-tab-button tab="exam" data-go="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><ion-label><span class="legacy-nav">Контрольная</span><span class="new-nav">Контрольная</span></ion-label></ion-tab-button>
   <ion-tab-button tab="theory" data-go="theory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg><ion-label><span class="legacy-nav">Теория</span><span class="new-nav">Справочные материалы</span></ion-label></ion-tab-button>
   <ion-tab-button tab="lab" data-go="lab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/><path d="M7.5 15h9"/></svg><ion-label><span class="legacy-nav">Лаборатория</span><span class="new-nav">Инструменты</span></ion-label></ion-tab-button>
   <ion-tab-button tab="progress" data-go="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><ion-label>Прогресс</ion-label></ion-tab-button>
@@ -154,6 +155,6 @@
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
 <script type="module" src="lib/material/buttons.js"></script>
-<script defer src="js/app.7769ee01f6.js"></script>
+<script defer src="js/app.6d533d74ea.js"></script>
 </body>
 </html>
