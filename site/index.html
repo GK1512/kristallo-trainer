@@ -5,7 +5,7 @@
 <script src="locales/load.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3558A8">
-<meta name="description" content="Тренажёр по кристаллографии: модели кристаллов, симметрия, проекция, простые формы и символы граней по учебнику Е. Н. Завьялова (МГРИ).">
+<meta name="description" content="Тренажёр по кристаллографии: модели кристаллов, симметрия, проекция, простые формы и символы граней.">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -38,7 +38,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.2b8955590b.css">
+<link rel="stylesheet" href="css/app.19e7fb32bd.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -90,7 +90,6 @@
   <div class="desk">
     <ion-card class="stage"><ion-card-content>
       <div class="head"><h3 id="mTitle">—</h3><span class="muted" id="mLike"></span></div>
-      <figure class="mphoto" id="mPhoto" hidden><img alt="" width="160" height="160" loading="lazy"><figcaption></figcaption></figure>
       <div id="specimenTools" class="studio-panel" hidden>
         <div class="studio-controls"><label>Визуализация <select id="studioMode"><option value="real">Реалистичный</option><option value="shaded">Затенённый</option><option value="line">Линейный рисунок</option><option value="blocks">Блоки Гаюи</option><option value="inside">Структура</option></select></label></div>
         <div id="studioSurface" class="studio-controls"><label>Блеск <select id="facetFinish"><option value="auto">По модели</option><option value="vitreous">Стеклянный</option><option value="metal">Металлический</option><option value="matte">Матовый</option></select></label><label id="studioOpacity">Непрозрачность <input id="facetOpacity" type="range" min="15" max="100" step="5" value="100"><output id="opacityValue" for="facetOpacity">100%</output></label></div>
@@ -152,7 +151,7 @@
 </ion-content>
 <ion-footer class="tabfoot">
 <ion-tab-bar id="tabbar" class="tabbar" selected-tab="models" aria-label="Разделы приложения">
-  <ion-tab-button tab="models" data-go="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l7 4 7-4"/></svg><ion-label><span class="legacy-nav">Модели</span><span class="new-nav">Обзор</span></ion-label></ion-tab-button>
+  <ion-tab-button tab="models" data-go="models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 3v18M5 7l7 4 7-4"/></svg><ion-label><span class="legacy-nav">Модели</span><span class="new-nav">Тренажёр</span></ion-label></ion-tab-button>
   <ion-tab-button tab="structs" data-go="structs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8l10 0M7 8l5 9M17 8l-5 9"/><circle cx="6" cy="7" r="3"/><circle cx="18" cy="7" r="3"/><circle cx="12" cy="18" r="3"/></svg><ion-label>Структуры</ion-label></ion-tab-button>
   <ion-tab-button tab="exam" data-go="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><ion-label><span class="legacy-nav">Контрольная</span><span class="new-nav">Контрольная</span></ion-label></ion-tab-button>
   <ion-tab-button tab="theory" data-go="theory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg><ion-label><span class="legacy-nav">Теория</span><span class="new-nav">Справочник</span></ion-label></ion-tab-button>
@@ -164,6 +163,6 @@
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
 <script type="module" src="lib/material/buttons.js"></script>
-<script defer src="js/app.1c6ff299de.js"></script>
+<script defer src="js/app.8667d1d1da.js"></script>
 </body>
 </html>
