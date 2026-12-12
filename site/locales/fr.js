@@ -7471,5 +7471,13 @@ globalThis.KRISTALLO_TEXT={
  "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "Ce modèle est de classe −3m et le quartz α de classe 32. Les modèles 200 et 201 présentent ses deux structures énantiomorphes.",
  "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "L’argentite cubique est une phase de haute température de Ag₂S. À température ambiante, l’acanthite monoclinique peut en conserver la forme.",
  "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z suit l’axe d’ordre 6 ou l’axe d’ordre 3 normal à un miroir. Y suit un axe horizontal d’ordre 2, la normale à un miroir vertical ou la projection d’une normale de face. X, Y et U sont à 120°.",
- "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "Dans 222 et mmm, les axes suivent les axes d’ordre 2. Dans mm2, Z suit le seul axe d’ordre 2, X et Y sont normaux aux miroirs. Une permutation peut donner 2mm ou m2m."
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "Dans 222 et mmm, les axes suivent les axes d’ordre 2. Dans mm2, Z suit le seul axe d’ordre 2, X et Y sont normaux aux miroirs. Une permutation peut donner 2mm ou m2m.",
+ "Draft": "Brouillon",
+ "Save on device": "Enregistrer sur cet appareil",
+ "Could not save changes.": "Échec de l’enregistrement.",
+ "Draft saved. It will not be sent automatically.": "Brouillon enregistré. Aucun envoi automatique.",
+ "Delivery unconfirmed. Save a draft without automatic sending?": "Envoi non confirmé. Enregistrer un brouillon sans envoi automatique ?",
+ "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms reçoit la catégorie, le texte, l’heure, l’adresse IP et les coordonnées indiquées. Les détails ci-dessus ne sont joints que si vous cochez la case. Le service peut conserver le message pendant trois ans au maximum.",
+ "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD reçoit la requête ou le nom du premier résultat pour d, le numéro de la fiche consultée et votre adresse IP. Les fichiers locaux restent sur l’appareil.",
+ "Contact the developer or request deletion": "Contacter le développeur ou demander la suppression"
 };

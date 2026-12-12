@@ -7645,5 +7645,13 @@ globalThis.KRISTALLO_TEXT={
  "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "Dieses Modell gehört zu −3m, α-Quarz zu 32. Die Modelle 200 und 201 zeigen seine beiden enantiomorphen Strukturen.",
  "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "Kubischer Argentit ist eine Hochtemperaturphase von Ag₂S. Monokliner Akanthit kann bei Raumtemperatur den früheren Umriss bewahren.",
  "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z folgt der sechszähligen Achse oder einer dreizähligen senkrecht zu einer Spiegelebene. Y folgt einer horizontalen zweizähligen Achse, einer vertikalen Spiegelnormalen oder einer projizierten Flächennormalen. X, Y und U bilden 120°.",
- "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "In 222 und mmm folgen X, Y und Z den zweizähligen Achsen. In mm2 folgt Z der einzigen zweizähligen Achse, X und Y stehen senkrecht zu den Spiegeln. Achsentausch ergibt 2mm oder m2m."
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "In 222 und mmm folgen X, Y und Z den zweizähligen Achsen. In mm2 folgt Z der einzigen zweizähligen Achse, X und Y stehen senkrecht zu den Spiegeln. Achsentausch ergibt 2mm oder m2m.",
+ "Draft": "Entwurf",
+ "Save on device": "Auf dem Gerät speichern",
+ "Could not save changes.": "Änderungen konnten nicht gespeichert werden.",
+ "Draft saved. It will not be sent automatically.": "Entwurf gespeichert. Kein automatischer Versand.",
+ "Delivery unconfirmed. Save a draft without automatic sending?": "Zustellung nicht bestätigt. Als Entwurf ohne automatischen Versand speichern?",
+ "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms erhält Kategorie, Text, Zeitpunkt, IP-Adresse und die angegebenen Kontaktdaten. Die Angaben oben werden nur bei gesetztem Häkchen angehängt. Der Dienst kann Einsendungen bis zu drei Jahre speichern.",
+ "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD erhält die Suchanfrage oder den Namen des ersten Treffers für d, die geöffnete Datensatznummer und die IP-Adresse. Lokale Dateien bleiben auf dem Gerät.",
+ "Contact the developer or request deletion": "Entwickler kontaktieren oder Löschung beantragen"
 };

@@ -7852,5 +7852,13 @@ globalThis.KRISTALLO_TEXT={
  "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "该教学模型属 −3m，α 石英属 32。模型 200 和 201 展示了它的两种对映结构。",
  "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "等轴晶系的辉银矿是 Ag₂S 的高温相。常温下单斜晶系的螺状硫银矿可保留原来的外形。",
  "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z 轴沿六次轴或垂直于镜面的三次轴。Y 轴可沿水平二次轴、竖直镜面法线或适当晶面法线的投影。X、Y、U 互成 120°。",
- "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "在 222 和 mmm 中，三轴均沿二次轴。在 mm2 中，Z 沿唯一的二次轴，X 和 Y 为镜面法线。轴的置换可得到 2mm 或 m2m。"
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "在 222 和 mmm 中，三轴均沿二次轴。在 mm2 中，Z 沿唯一的二次轴，X 和 Y 为镜面法线。轴的置换可得到 2mm 或 m2m。",
+ "Draft": "草稿",
+ "Save on device": "保存到设备",
+ "Could not save changes.": "无法保存更改。",
+ "Draft saved. It will not be sent automatically.": "草稿已保存，不会自动发送。",
+ "Delivery unconfirmed. Save a draft without automatic sending?": "无法确认是否已送达。是否保存草稿而不自动发送？",
+ "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms 将接收类别、正文、时间、IP 地址及您提供的联系方式。仅勾选时才会附加上述信息。该服务最多可保存提交内容三年。",
+ "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD 将收到查询内容或首个匹配的晶面间距所对应的名称、打开的记录编号和 IP 地址。本地文件保留在设备上。",
+ "Contact the developer or request deletion": "联系开发者或申请删除数据"
 };

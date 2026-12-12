@@ -2,6 +2,11 @@
   const language=document.documentElement.lang;
   const english=document.getElementById('en');
   const links=document.querySelector('.lang');
+  let original='ru';
+  for(const section of document.querySelectorAll('main section')){
+    if(section===english)original='en';
+    section.lang=original;
+  }
   if(language==='ru')return;
   const home=links.querySelector('[href="#en"]');
   const table=globalThis.KRISTALLO_TEXT||{};
@@ -18,7 +23,7 @@
   let section=english;
   while(section){
     const cloned=section.cloneNode(true);
-    cloned.removeAttribute('id');
+    cloned.removeAttribute('id');cloned.lang=language;
     const walker=document.createTreeWalker(cloned,NodeFilter.SHOW_TEXT);
     while(walker.nextNode()){
       const text=walker.currentNode,source=text.data.trim();

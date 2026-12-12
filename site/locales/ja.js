@@ -7377,5 +7377,13 @@ globalThis.KRISTALLO_TEXT={
  "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "この教材の形は−3m、α石英は32です。モデル200と201では互いに鏡像の構造を示しています。",
  "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "立方晶の輝銀鉱はAg₂Sの高温相です。室温では単斜晶の針銀鉱が元の外形を保つことがあります。",
  "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z軸は6回軸または鏡面に垂直な3回軸に沿います。Y軸は水平な2回軸、鉛直鏡面の法線、または適切な面の法線の投影に沿います。X、Y、U軸は互いに120°です。",
- "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "222とmmmでは各軸を2回軸に取ります。mm2ではZ軸を唯一の2回軸に、X軸とY軸を鏡面の法線に取ります。軸の入れ替えで2mmやm2mになります。"
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "222とmmmでは各軸を2回軸に取ります。mm2ではZ軸を唯一の2回軸に、X軸とY軸を鏡面の法線に取ります。軸の入れ替えで2mmやm2mになります。",
+ "Draft": "下書き",
+ "Save on device": "端末に保存",
+ "Could not save changes.": "変更を保存できませんでした。",
+ "Draft saved. It will not be sent automatically.": "下書きを保存しました。自動送信はされません。",
+ "Delivery unconfirmed. Save a draft without automatic sending?": "送信を確認できませんでした。自動送信せずに下書きを保存しますか？",
+ "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms は種類、本文、時刻、IP アドレス、入力した連絡先を受け取ります。上記の情報はチェックした場合のみ添付されます。送信内容は最長 3 年間保存される場合があります。",
+ "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD に検索語または面間隔 d に一致する最初の候補名、開いたレコード番号、IP アドレスが送信されます。端末上のファイルは送信されません。",
+ "Contact the developer or request deletion": "開発者への連絡・削除依頼"
 };

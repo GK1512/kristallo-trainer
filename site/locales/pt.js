@@ -7416,5 +7416,13 @@ globalThis.KRISTALLO_TEXT={
  "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "Este modelo é da classe −3m. O quartzo α pertence a 32. Os modelos 200 e 201 mostram as suas estruturas enantiomorfas.",
  "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "A argentite cúbica é uma fase de alta temperatura de Ag₂S. À temperatura ambiente, a acantite monoclínica pode manter a forma anterior.",
  "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z segue o eixo de ordem 6 ou o de ordem 3 normal a um plano de simetria. Y segue um eixo horizontal de ordem 2, a normal a um plano de simetria vertical ou a projeção da normal de uma face. X, Y e U formam 120°.",
- "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "Em 222 e mmm os eixos seguem eixos de ordem 2. Em mm2, Z segue o único eixo de ordem 2, X e Y são normais aos espelhos. A permutação pode dar 2mm ou m2m."
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "Em 222 e mmm os eixos seguem eixos de ordem 2. Em mm2, Z segue o único eixo de ordem 2, X e Y são normais aos espelhos. A permutação pode dar 2mm ou m2m.",
+ "Draft": "Rascunho",
+ "Save on device": "Guardar no dispositivo",
+ "Could not save changes.": "Não foi possível guardar as alterações.",
+ "Draft saved. It will not be sent automatically.": "Rascunho guardado. Sem envio automático.",
+ "Delivery unconfirmed. Save a draft without automatic sending?": "Envio não confirmado. Guardar um rascunho sem envio automático?",
+ "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "O Web3Forms recebe a categoria, o texto, a hora, o endereço IP e os contactos indicados. Os detalhes acima só são anexados se selecionar a opção. O serviço pode conservar os dados enviados até três anos.",
+ "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "A COD recebe a pesquisa ou o nome do primeiro resultado para d, o número do registo aberto e o endereço IP. Os ficheiros locais permanecem no dispositivo.",
+ "Contact the developer or request deletion": "Contactar o programador ou solicitar a eliminação"
 };
