@@ -7841,5 +7841,16 @@ globalThis.KRISTALLO_TEXT={
  "Step": "步骤",
  "Restart": "重新开始",
  "Resume assessment": "继续测验",
- "Restore failed. Check available storage.": "恢复失败，请检查可用空间。"
+ "Restore failed. Check available storage.": "恢复失败，请检查可用空间。",
+ "Axis setting": "晶轴定向",
+ "Comparison setting": "用于比对的定向",
+ "Z points to the centre. For oblique axes place the projection of X downwards. For X, Y, U place Y to the right. Use a right-handed basis consistently for symmetry elements, poles and all face indices.": "Z 轴投影在圆心。斜交时 X 轴的投影向下。采用 X、Y、U 轴时 Y 轴向右。对称要素、极点和所有晶面指数应使用同一右手坐标系。",
+ "A prime at the rim marks the projected direction of an oblique axis.": "圆周上的撇号表示斜交轴的投影方向。",
+ "The vesuvianite model has a tetragonal 4/mmm habit. Lower-symmetry structures, including monoclinic ones, are also known.": "该符山石模型为四方晶系 4/mmm 晶形。也存在对称性较低的结构，包括单斜结构。",
+ "Beryl has class 6/mmm. Hexagonal apatite typically has class 6/m. Similar prisms do not establish equal structural symmetry.": "绿柱石属 6/mmm，六方磷灰石通常属 6/m。柱状外形相似不能证明结构对称性相同。",
+ "Calcite has class −3m. Ordered dolomite has class −3 despite the similar rhombohedral habit.": "方解石属 −3m。有序白云石虽然菱面体外形相似，但属 −3。",
+ "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "该教学模型属 −3m，α 石英属 32。模型 200 和 201 展示了它的两种对映结构。",
+ "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "等轴晶系的辉银矿是 Ag₂S 的高温相。常温下单斜晶系的螺状硫银矿可保留原来的外形。",
+ "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z 轴沿六次轴或垂直于镜面的三次轴。Y 轴可沿水平二次轴、竖直镜面法线或适当晶面法线的投影。X、Y、U 互成 120°。",
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "在 222 和 mmm 中，三轴均沿二次轴。在 mm2 中，Z 沿唯一的二次轴，X 和 Y 为镜面法线。轴的置换可得到 2mm 或 m2m。"
 };

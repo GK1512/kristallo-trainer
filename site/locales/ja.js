@@ -7366,5 +7366,16 @@ globalThis.KRISTALLO_TEXT={
  "Step": "ステップ",
  "Restart": "最初から",
  "Resume assessment": "テストを再開",
- "Restore failed. Check available storage.": "復元できません。空き容量を確認してください。"
+ "Restore failed. Check available storage.": "復元できません。空き容量を確認してください。",
+ "Axis setting": "結晶軸の設定",
+ "Comparison setting": "照合に用いた設定",
+ "Z points to the centre. For oblique axes place the projection of X downwards. For X, Y, U place Y to the right. Use a right-handed basis consistently for symmetry elements, poles and all face indices.": "Z軸は中心に投影します。斜交軸ではX軸の投影を下に、X、Y、U軸ではY軸を右に取ります。対称要素、極、面指数には一貫して同じ右手系を使います。",
+ "A prime at the rim marks the projected direction of an oblique axis.": "円周上のプライム記号は斜交軸の投影方向を表します。",
+ "The vesuvianite model has a tetragonal 4/mmm habit. Lower-symmetry structures, including monoclinic ones, are also known.": "このベスブ石のモデルは正方晶系の4/mmmです。単斜晶系など、対称性の低い構造も知られています。",
+ "Beryl has class 6/mmm. Hexagonal apatite typically has class 6/m. Similar prisms do not establish equal structural symmetry.": "緑柱石は6/mmm、六方晶系のアパタイトは通常6/mです。柱状の外形が似ていても構造の対称性が同じとは限りません。",
+ "Calcite has class −3m. Ordered dolomite has class −3 despite the similar rhombohedral habit.": "方解石は−3mです。規則配列のドロマイトは菱面体の外形が似ていても−3です。",
+ "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "この教材の形は−3m、α石英は32です。モデル200と201では互いに鏡像の構造を示しています。",
+ "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "立方晶の輝銀鉱はAg₂Sの高温相です。室温では単斜晶の針銀鉱が元の外形を保つことがあります。",
+ "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z軸は6回軸または鏡面に垂直な3回軸に沿います。Y軸は水平な2回軸、鉛直鏡面の法線、または適切な面の法線の投影に沿います。X、Y、U軸は互いに120°です。",
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "222とmmmでは各軸を2回軸に取ります。mm2ではZ軸を唯一の2回軸に、X軸とY軸を鏡面の法線に取ります。軸の入れ替えで2mmやm2mになります。"
 };

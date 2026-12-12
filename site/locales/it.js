@@ -7561,5 +7561,16 @@ globalThis.KRISTALLO_TEXT={
  "Step": "Passaggio",
  "Restart": "Ricomincia",
  "Resume assessment": "Riprendi la prova",
- "Restore failed. Check available storage.": "Ripristino non riuscito. Controlla lo spazio disponibile."
+ "Restore failed. Check available storage.": "Ripristino non riuscito. Controlla lo spazio disponibile.",
+ "Axis setting": "Orientamento degli assi",
+ "Comparison setting": "Orientamento di confronto",
+ "Z points to the centre. For oblique axes place the projection of X downwards. For X, Y, U place Y to the right. Use a right-handed basis consistently for symmetry elements, poles and all face indices.": "Z si proietta al centro. Con assi obliqui orienta la proiezione di X verso il basso. Con X, Y, U orienta Y a destra. Usa la stessa base destrorsa per elementi di simmetria, poli e indici.",
+ "A prime at the rim marks the projected direction of an oblique axis.": "Un apice sul bordo indica la proiezione di un asse obliquo.",
+ "The vesuvianite model has a tetragonal 4/mmm habit. Lower-symmetry structures, including monoclinic ones, are also known.": "Il modello di vesuviana ha abito tetragonale 4/mmm. Esistono anche strutture a simmetria inferiore, comprese quelle monocline.",
+ "Beryl has class 6/mmm. Hexagonal apatite typically has class 6/m. Similar prisms do not establish equal structural symmetry.": "Il berillo è di classe 6/mmm, l’apatite esagonale di solito 6/m. Prismi simili non provano la stessa simmetria strutturale.",
+ "Calcite has class −3m. Ordered dolomite has class −3 despite the similar rhombohedral habit.": "La calcite è di classe −3m, la dolomite ordinata di classe −3, sebbene i romboedri siano simili.",
+ "This teaching model has class −3m. Alpha quartz belongs to class 32. Models 200 and 201 show its two enantiomorphic structures.": "Questo modello è di classe −3m. Il quarzo α appartiene a 32. I modelli 200 e 201 mostrano le sue strutture enantiomorfe.",
+ "Cubic argentite is a high-temperature phase of Ag₂S. At room temperature monoclinic acanthite can retain the earlier crystal outline.": "L’argentite cubica è una fase di alta temperatura di Ag₂S. A temperatura ambiente l’acantite monoclina può conservarne la forma.",
+ "Z follows a sixfold axis or a threefold axis normal to a mirror. Choose Y along a horizontal twofold axis, normal to a vertical mirror or along the projected normal of a suitable face. X, Y and U are 120° apart.": "Z segue l’asse di ordine 6 o quello di ordine 3 normale a un piano di simmetria. Y segue un asse orizzontale di ordine 2, la normale a un piano di simmetria verticale o la proiezione di una normale di faccia. X, Y e U formano 120°.",
+ "In 222 and mmm the three axes follow the twofold axes. In standard mm2, Z follows the only twofold axis and X and Y are normal to the mirrors. Permuting axes changes the symbol to 2mm or m2m.": "In 222 e mmm gli assi seguono gli assi di ordine 2. In mm2 Z segue l’unico asse di ordine 2, X e Y sono normali ai piani di simmetria. Una permutazione può dare 2mm o m2m."
 };
