@@ -2948,6 +2948,8 @@ globalThis.KRISTALLO_TEXT={
  "Related questions": "関連する質問",
  "Release of energy.": "エネルギーの解放。",
  "Release the axis": "軸線を解放して下さい",
+ "Edited model": "変更後のモデル", "Could not save your message. Try sending again when online.": "メッセージを保存できませんでした。オンラインになったら再送してください。",
+ "Calculations and models work offline. COD searches and downloads require internet access.": "計算とモデル表示はオフラインで利用できます。COD の検索とダウンロードにはインターネット接続が必要です。",
  "Mineral examples": "鉱物の例",
  "Release the axis lock first.": "軸ロックを最初にリリースします。",
  "Remember": "おすすめ",

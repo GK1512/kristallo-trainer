@@ -3175,6 +3175,8 @@ globalThis.KRISTALLO_TEXT={
  "Related questions": "有关问题",
  "Release of energy.": "释能.",
  "Release the axis": "释放轴",
+ "Edited model": "修改后的模型", "Could not save your message. Try sending again when online.": "无法保存消息。请联网后重新发送。",
+ "Calculations and models work offline. COD searches and downloads require internet access.": "计算和模型可离线使用。搜索 COD 或从中下载文件需要联网。",
  "Mineral examples": "矿物实例",
  "Release the axis lock first.": "先释轴锁.",
  "Remember": "记住",

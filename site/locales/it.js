@@ -3046,6 +3046,8 @@ globalThis.KRISTALLO_TEXT={
  "Related questions": "Domande e domande",
  "Release of energy.": "Liberazione dell'energia.",
  "Release the axis": "Rilasciare l'asse",
+ "Edited model": "Modello modificato", "Could not save your message. Try sending again when online.": "Impossibile salvare il messaggio. Riprova quando sei online.",
+ "Calculations and models work offline. COD searches and downloads require internet access.": "Calcoli e modelli funzionano offline. La ricerca e il download dalla COD richiedono una connessione a Internet.",
  "Mineral examples": "Esempi di minerali",
  "Release the axis lock first.": "Rilasciare prima la serratura dell'asse.",
  "Remember": "Ricordati",
