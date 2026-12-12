@@ -1711,7 +1711,7 @@ globalThis.KRISTALLO_TEXT={
  "FeO wt %": "%",
  "Feature of the formula": "Caractéristique de la formule",
  "Features": "Caractéristiques",
- "Feedback": "Commentaires",
+ "Feedback": "Contacter l’équipe",
  "Feldspars": "Feutres",
  "Feldspars ≈ 57 % (Al for Si, K, Na, Ca compensation); quartz ≈ 11 %.": "Feldspars -57 % (Al pour la compensation Si, K, Na, Ca); quartz -11 %.",
  "Fersman’s diagonal row: Li⁺ and Mg²⁺ (0.68 and 0.74 Å).": "Ligne diagonale de Fersman : Li+ et Mg²⁺ (0.68 et 0.74 Å).",
@@ -5266,7 +5266,7 @@ globalThis.KRISTALLO_TEXT={
  "elongated or flattened, but with a regular (isometric) cross-section": "allongé ou aplati, mais avec une section transversale (isométrique) régulière",
  "elongated or flattened, with an isometric cross-section": "allongé ou aplati, avec une section isométrique",
  "elongated prisms with a hexagonal section; a band silicate": "prismes allongés avec une section hexagonale; silicate de bande",
- "email or Telegram": "e-mail ou télégramme",
+ "email or Telegram": "E-mail ou identifiant Telegram",
  "empirical": "empirique",
  "empty": "vide",
  "end": "fin",
@@ -7479,5 +7479,6 @@ globalThis.KRISTALLO_TEXT={
  "Delivery unconfirmed. Save a draft without automatic sending?": "Envoi non confirmé. Enregistrer un brouillon sans envoi automatique ?",
  "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms reçoit la catégorie, le texte, l’heure, l’adresse IP et les coordonnées indiquées. Les détails ci-dessus ne sont joints que si vous cochez la case. Le service peut conserver le message pendant trois ans au maximum.",
  "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD reçoit la requête ou le nom du premier résultat pour d, le numéro de la fiche consultée et votre adresse IP. Les fichiers locaux restent sur l’appareil.",
- "Contact the developer or request deletion": "Contacter le développeur ou demander la suppression"
+ "Contact the developer or request deletion": "Contacter le développeur ou demander la suppression",
+ "Include app section and device details": "Joindre la rubrique et les données de l’appareil"
 };

@@ -1484,7 +1484,7 @@ globalThis.KRISTALLO_TEXT={
  "Definition; examples KH₂PO₄ — KH₂AsO₄ — NH₄H₂PO₄, NaNO₃ — CaCO₃.": "Definição; exemplos KH₂PO₄ — KH₂AsO₄ — NH₄H₂PO₄, NaNO₃ — CaCO₃.",
  "Definition; kinds of substitution.": "Definição; tipos de substituição.",
  "Degenerate unit cell": "Célula unitária degenerada",
- "Delete": "Apagar",
+ "Delete": "Eliminar",
  "Delete face": "Apagar face",
  "Deletion on request:": "Supressão a pedido:",
  "Dense nets grow slowly and remain on the crystal; they have small indices (question 16).": "Redes densas crescem lentamente e permanecem no cristal; elas têm pequenos índices (pergunta 16).",
@@ -2018,7 +2018,7 @@ globalThis.KRISTALLO_TEXT={
  "How to name a form without the app": "Como nomear um formulário sem o aplicativo",
  "How to pick out the cell on a model": "Como escolher a célula em um modelo",
  "How to project a model — step by step": "Como projetar um modelo — passo a passo",
- "How to reach you (optional)": "Como contactá-lo (opcional)",
+ "How to reach you (optional)": "Contacto para resposta (opcional)",
  "How to read a class stereogram": "Como ler um estereograma de classe",
  "How to read a projection": "Como ler uma projeção",
  "How to read it": "Como ler",
@@ -5259,7 +5259,7 @@ globalThis.KRISTALLO_TEXT={
  "elongated or flattened, but with a regular (isometric) cross-section": "alongado ou achatado, mas com secção transversal regular (isométrica)",
  "elongated or flattened, with an isometric cross-section": "alongado ou achatado, com secção transversal isométrica",
  "elongated prisms with a hexagonal section; a band silicate": "prismas alongados com uma secção hexagonal; um silicato de banda",
- "email or Telegram": "e- mail ou Telegram",
+ "email or Telegram": "Email ou nome de utilizador do Telegram",
  "empirical": "empírico",
  "empty": "vazio",
  "end": "fim",
@@ -7424,5 +7424,7 @@ globalThis.KRISTALLO_TEXT={
  "Delivery unconfirmed. Save a draft without automatic sending?": "Envio não confirmado. Guardar um rascunho sem envio automático?",
  "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "O Web3Forms recebe a categoria, o texto, a hora, o endereço IP e os contactos indicados. Os detalhes acima só são anexados se selecionar a opção. O serviço pode conservar os dados enviados até três anos.",
  "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "A COD recebe a pesquisa ou o nome do primeiro resultado para d, o número do registo aberto e o endereço IP. Os ficheiros locais permanecem no dispositivo.",
- "Contact the developer or request deletion": "Contactar o programador ou solicitar a eliminação"
+ "Contact the developer or request deletion": "Contactar o programador ou solicitar a eliminação",
+ "Feedback": "Comentários",
+ "Include app section and device details": "Anexar secção e dados do dispositivo"
 };

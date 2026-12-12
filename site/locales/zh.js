@@ -2126,7 +2126,7 @@ globalThis.KRISTALLO_TEXT={
  "How to name a form without the app": "如何命名一个没有应用程序的表格",
  "How to pick out the cell on a model": "如何在模型上挑出细胞",
  "How to project a model — step by step": "如何树立一个模式——逐步",
- "How to reach you (optional)": "如何联系你( 可选)",
+ "How to reach you (optional)": "回复联系方式（可选）",
  "How to read a class stereogram": "如何读取类立体图",
  "How to read a projection": "如何读取投影",
  "How to read it": "如何读出来",
@@ -5489,7 +5489,7 @@ globalThis.KRISTALLO_TEXT={
  "elongated or flattened, but with a regular (isometric) cross-section": "长或扁平,但有固定(同位)截面",
  "elongated or flattened, with an isometric cross-section": "长或平整,截面同位素",
  "elongated prisms with a hexagonal section; a band silicate": "长棱形,有六边形部分; 带硅酸盐",
- "email or Telegram": "电子邮件或电报",
+ "email or Telegram": "电子邮箱或 Telegram 用户名",
  "empirical": "实 证 论",
  "empty": "空",
  "end": "结束",
@@ -7860,5 +7860,6 @@ globalThis.KRISTALLO_TEXT={
  "Delivery unconfirmed. Save a draft without automatic sending?": "无法确认是否已送达。是否保存草稿而不自动发送？",
  "Web3Forms receives the category, text, time, IP address and any contact you provide. Details above are included only if checked. The service may retain submissions for up to three years.": "Web3Forms 将接收类别、正文、时间、IP 地址及您提供的联系方式。仅勾选时才会附加上述信息。该服务最多可保存提交内容三年。",
  "COD receives your query or the first d-spacing match name, the record ID you open and your IP address. Local files stay on your device.": "COD 将收到查询内容或首个匹配的晶面间距所对应的名称、打开的记录编号和 IP 地址。本地文件保留在设备上。",
- "Contact the developer or request deletion": "联系开发者或申请删除数据"
+ "Contact the developer or request deletion": "联系开发者或申请删除数据",
+ "Include app section and device details": "附上当前栏目和设备信息"
 };
