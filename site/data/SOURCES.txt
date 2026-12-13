@@ -17,3 +17,25 @@ Task formulas (RRUFF IMA mineral list, https://rruff.info/ima/):
 t05 represents the Fe/Zn members of the tetrahedrite series, Cu10(Fe,Zn)2Sb4S13,
 following the 2019 IMA nomenclature. t07 is the general formula for vesuvianite.
 t17 uses the molecular As4S4 unit of realgar (empirical composition AsS).
+
+Virtual laboratory
+------------------
+Each new experimental cell includes the accession and bibliographic record
+of the original structure in js/lab-cells.js. Crystallography Open Database
+(CC0), https://www.crystallography.net/cod/<accession>.cif . Rebuild from
+the listed CIFs using tools/structure-catalog.py. Symmetry expansion uses
+Gemmi 0.7.5. Sites have full occupancy. Calculated neighbour cutoffs are
+display choices. They are neither bond orders nor a cleavage-energy model.
+Cells labelled as teaching cells are idealized models from js/structs.js.
+For apatite and topaz the drawings represent the fluorine end members.
+
+Covalent radii in angstroms: B. Cordero et al. (2008), Dalton Trans.,
+2832–2838, https://doi.org/10.1039/B801115J (via periodictable).
+Effective ionic radii for selected environments: R. D. Shannon (1976),
+Acta Cryst. A32, 751–767, https://doi.org/10.1107/S0567739476001551 .
+Radii are illustrative, not electron-density isosurfaces.
+The reflection instrument uses ideal specular reflection. Face indexing
+compares directions in the known lattice, without determining diffraction
+orders. The growth model intersects moving half-spaces. Its support speeds
+and time are dimensionless. Druse, growth band and terrace illustrations
+are schematic. The competition experiment uses first arrival in a section.
