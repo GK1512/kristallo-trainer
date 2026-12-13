@@ -5854,7 +5854,7 @@ globalThis.KRISTALLO_TEXT={
  "none (harder than the plate)": "なし(プレートよりも硬い)",
  "none (parting)": "なし(一部)",
  "none — optically isotropic": "どれも光学的に異方性",
- "none; conchoidal fracture": "どれも; 護衛的な骨折",
+ "very poor, rarely observed. Conchoidal fracture": "ごく不明瞭で、まれにしか観察されない。断口は貝殻状",
  "noopener": "ノリパー",
  "nophoto": "ノフォト",
  "normal": "普通",

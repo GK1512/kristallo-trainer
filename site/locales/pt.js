@@ -5933,7 +5933,7 @@ globalThis.KRISTALLO_TEXT={
  "none (parting)": "nenhum (partir)",
  "none — optically isotropic": "nenhum — opticamente isotrópico",
  "none: P, C, I, F — all four occur": "nenhum: P, C, I, F — todos os quatro ocorrem",
- "none; conchoidal fracture": "nenhuma; fratura conchoidal",
+ "very poor, rarely observed. Conchoidal fracture": "muito imperfeita, raramente observável. Fratura concoidal",
  "normal to P": "normal a P",
  "normal to a face (or its projection)": "normal a uma face (ou à sua projeção)",
  "normal to the plane": "normal para o plano",

@@ -39,9 +39,11 @@ compares directions in the known lattice, without determining diffraction
 orders. The growth model intersects moving half-spaces. Its support speeds
 and time are dimensionless. Druse, growth band and terrace illustrations
 are schematic. The competition experiment uses first arrival in a section.
-Mineral property checks, build 148
+Mineral property checks, builds 148 and 153
 Handbook of Mineralogy, Mineralogical Society of America.
 https://www.handbookofmineralogy.org/pdfs/beryl.pdf
+Quartz has rarely observable poor cleavage and typically conchoidal fracture.
+https://www.handbookofmineralogy.org/pdfs/quartz.pdf
 See tests/references/handbook.json for PDF names and measured anchors.
 Mohs hardness is ordinal. Density ranges are rounded teaching ranges.
 Schorl, almandine and fluorapatite are specific examples. The olivine

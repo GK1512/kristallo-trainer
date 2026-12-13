@@ -6238,7 +6238,7 @@ globalThis.KRISTALLO_TEXT={
  "none (parting)": "无( 离开)",
  "none — optically isotropic": "无——光学同位素",
  "none: P, C, I, F — all four occur": "无:P、C、I、F——所有四个都发生过",
- "none; conchoidal fracture": "无; 圆锥骨折",
+ "very poor, rarely observed. Conchoidal fracture": "解理极不完全，极少观察到。贝壳状断口",
  "noopener": "无打开器",
  "nophoto": "无光",
  "normal": "常规",

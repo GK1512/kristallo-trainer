@@ -6024,7 +6024,7 @@ globalThis.KRISTALLO_TEXT={
  "none (parting)": "nessuno (parte)",
  "none — optically isotropic": "nessuno — otticamente isotropica",
  "none: P, C, I, F — all four occur": "nessuno: P, C, I, F — tutti e quattro si verificano",
- "none; conchoidal fracture": "nessuna; frattura concoidale",
+ "very poor, rarely observed. Conchoidal fracture": "molto imperfetta, raramente osservabile. Frattura concoide",
  "nophoto": "nofoto",
  "normal": "normale",
  "normal to P": "normale a P",

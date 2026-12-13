@@ -6087,7 +6087,7 @@ globalThis.KRISTALLO_TEXT={
  "none (parting)": "keine (Abtrennung)",
  "none — optically isotropic": "keine — optisch isotrop",
  "none: P, C, I, F — all four occur": "keine: P, C, I, F - alle vier treten auf",
- "none; conchoidal fracture": "keine; konchoidale Fraktur",
+ "very poor, rarely observed. Conchoidal fracture": "sehr undeutlich, selten zu beobachten. Muscheliger Bruch",
  "noopener": "Noopener",
  "nophoto": "Nophoto",
  "normal to P": "normal zu P",
