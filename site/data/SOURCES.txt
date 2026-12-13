@@ -39,3 +39,14 @@ compares directions in the known lattice, without determining diffraction
 orders. The growth model intersects moving half-spaces. Its support speeds
 and time are dimensionless. Druse, growth band and terrace illustrations
 are schematic. The competition experiment uses first arrival in a section.
+Mineral property checks, build 148
+Handbook of Mineralogy, Mineralogical Society of America.
+https://www.handbookofmineralogy.org/pdfs/beryl.pdf
+See tests/references/handbook.json for PDF names and measured anchors.
+Mohs hardness is ordinal. Density ranges are rounded teaching ranges.
+Schorl, almandine and fluorapatite are specific examples. The olivine
+range spans forsterite and fayalite. Only primary cleavage families are
+included in some interactive sections. In calcite and dolomite (104)
+uses the structural hexagonal cell, with c four times the morphological c.
+Lattice basis vectors in a habit passport are relative. Structural cells
+use angstroms. A point group of a habit cannot establish a space group.

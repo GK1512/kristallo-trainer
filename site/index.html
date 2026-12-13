@@ -40,7 +40,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.cbc58f4d97.css">
+<link rel="stylesheet" href="css/app.7071ec1d79.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -117,6 +117,7 @@
         <md-filled-tonal-button id="exportStl">STL ↓</md-filled-tonal-button>
       </div>
       <div class="lockbox" id="lockBox"></div>
+      <details class="class-data scene-layers"><summary>Оси, плоскости и рентгеновский вид</summary>
       <ion-list class="toggles" lines="none">
         <ion-item><ion-toggle id="tAxes" justify="space-between">Оси симметрии</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tPlanes" justify="space-between">Плоскости</ion-toggle></ion-item>
@@ -125,7 +126,7 @@
         <ion-item><ion-toggle id="tGlass" justify="space-between">Рентгеновский вид</ion-toggle></ion-item>
         <ion-item><ion-toggle id="tSyng" justify="space-between" checked>Цвет по сингонии</ion-toggle></ion-item>
       </ion-list>
-      <div class="synglegend" id="syngLegend" aria-label="Цвета сингоний"></div>
+      <div class="synglegend" id="syngLegend" aria-label="Цвета сингоний"></div></details>
       <p class="muted small">Тяни модель, чтобы повернуть. Стрелки на клавиатуре тоже работают, когда модель в фокусе.</p>
     </ion-card-content></ion-card>
     <ion-accordion-group id="answers" class="answers" multiple>
@@ -167,6 +168,6 @@
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
 <script type="module" src="lib/material/buttons.js"></script>
-<script defer src="js/app.71f47d0dc4.js"></script>
+<script defer src="js/app.554b49f85a.js"></script>
 </body>
 </html>
