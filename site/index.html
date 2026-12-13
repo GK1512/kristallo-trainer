@@ -12,12 +12,12 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Кристаллы">
+<meta name="apple-mobile-web-app-title" content="Кристалло-тренер">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/favicon-64.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<title>Кристаллы — тренажёр</title>
+<title>Кристалло-тренер</title>
 <style>
 /* Заставка при запуске: показывается сразу, пока загружается приложение */
 #splash{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;align-content:center;gap:14px;background:radial-gradient(120% 90% at 30% 15%,#5A7BE0 0%,#3558A8 38%,#25307A 70%,#1A1846 100%);color:#fff;font-family:"Golos Text",system-ui,sans-serif;transition:opacity .5s ease,transform .5s ease;overflow:hidden}
@@ -41,7 +41,7 @@
 <link rel="stylesheet" href="lib/ionic/css/ionic.bundle.css">
 <link rel="stylesheet" href="lib/ionic/css/dark.class.css">
 <link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/app.f28529f83d.css">
+<link rel="stylesheet" href="css/app.cd7bea0656.css">
 </head>
 <body>
 <div id="splash" role="status" aria-label="Загрузка">
@@ -56,7 +56,7 @@
     <path class="sp-e" d="M0,-62 L-48,4 L0,62 L48,-4 Z M0,-62 L12,16 L0,62 M-48,4 L12,16 L48,-4"/>
     <path class="sp-e" style="stroke-opacity:.35;stroke-dasharray:3 4;animation:none;stroke-dashoffset:0" d="M0,-62 L-12,-16 L0,62 M-48,4 L-12,-16 L48,-4"/>
   </svg>
-  <div class="sp-t">Кристаллы</div>
+  <div class="sp-t">Кристалло-тренер</div>
   <div class="sp-s">тренажёр по кристаллографии</div>
   <div class="sp-bar"><i></i></div>
   <span class="sp-dot" style="left:12%;top:70%;animation-delay:.2s"></span><span class="sp-dot" style="left:82%;top:64%;animation-delay:1.4s"></span><span class="sp-dot" style="left:28%;top:22%;animation-delay:2.6s"></span><span class="sp-dot" style="left:70%;top:30%;animation-delay:3.4s"></span><span class="sp-dot" style="left:52%;top:84%;animation-delay:.9s"></span>
@@ -64,7 +64,7 @@
 <ion-app>
 <ion-header class="appbar">
   <ion-toolbar color="primary">
-    <div slot="start" class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 5v10l-8 5-8-5V7z"/><path d="M4 7l8 5 8-5M12 12v10"/></svg><span><b>Кристаллы</b><small class="sub">тренажёр по кристаллографии</small></span></div>
+    <div slot="start" class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 5v10l-8 5-8-5V7z"/><path d="M4 7l8 5 8-5M12 12v10"/></svg><span><b>Кристалло-тренер</b><small class="sub">тренажёр по кристаллографии</small></span></div>
     <div slot="end" class="topctl">
       <select id="langSeg" aria-label="Язык"><option translate="no" value="en">English</option><option translate="no" value="ru">Русский</option><option translate="no" value="zh">简体中文</option><option translate="no" value="de">Deutsch</option><option translate="no" value="fr">Français</option><option translate="no" value="es">Español</option><option translate="no" value="ja">日本語</option><option translate="no" value="it">Italiano</option><option translate="no" value="pt">Português</option><option translate="no" value="az">Azərbaycanca</option><option translate="no" value="hy">Հայերեն</option><option translate="no" value="be">Беларуская</option><option translate="no" value="kk">Қазақша</option><option translate="no" value="ky">Кыргызча</option><option translate="no" value="ro">Română</option><option translate="no" value="tg">Тоҷикӣ</option><option translate="no" value="uz">Oʻzbekcha</option><option translate="no" value="tk">Türkmençe</option></select>
       <ion-button id="setBtn" fill="clear" title="Настройки"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg><span class="control-name">Настройки</span></ion-button>
@@ -179,6 +179,6 @@
 <script defer src="lib/three/three.min.js"></script>
 <script type="module" src="lib/ionic/ionic.esm.js"></script>
 <script type="module" src="lib/material/buttons.js"></script>
-<script defer src="js/app.290ec50f32.js"></script>
+<script defer src="js/app.b07432e94a.js"></script>
 </body>
 </html>

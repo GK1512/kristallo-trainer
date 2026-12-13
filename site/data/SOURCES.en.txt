@@ -63,10 +63,15 @@ HPLT, translate-en-{be,kk,uz}-v2.0-hplt_opus, CC BY 4.0
 https://huggingface.co/HPLT  https://creativecommons.org/licenses/by/4.0/
 Translations are available offline.
 
-Educational provenance. The 19 model exercises, sets 6-57-4 and 6-57-5,
-and laboratory box reconstructions use orientations and face indices from
-the university practical materials of E. N. Zavyalov. The 40 review topics
-follow the examination syllabus "Кристаллография и минералогия. Часть 1".
-References include "Кристаллология" and "Минералы в земной коре".
-Construction from indices and independent computations do not transfer
-rights in an underlying selection, text, illustration or teaching guide.
+Teaching materials
+Kristallo Trainer is an independent project. The developer wrote the theory
+sections and compiled information from publicly available scientific sources.
+The reconstructions of sets 6-57-4 and 6-57-5 draw on photographs taken by
+the developer. The software constructs the 3D models from face parameters.
+Set numbers make it possible to match the models to physical specimens.
+
+Further reading
+E. N. Zavyalov. «Кристаллология».
+E. N. Zavyalov. «Минералы в земной коре».
+E. N. Zavyalov. «Геометрическое описание моделей идеализированных кристаллов».
+Course syllabus «Кристаллография и минералогия. Часть 1».
