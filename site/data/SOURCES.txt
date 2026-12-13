@@ -52,3 +52,24 @@ included in some interactive sections. In calcite and dolomite (104)
 uses the structural hexagonal cell, with c four times the morphological c.
 Lattice basis vectors in a habit passport are relative. Structural cells
 use angstroms. A point group of a habit cannot establish a space group.
+
+Release 156. The Euler check uses the polygon boundaries of each teaching
+model. Each edge of a closed manifold is shared by two faces. This check
+concerns topology only and cannot establish the symmetry of a specimen.
+The practice tasks use mathematical relations and standard notation.
+Rights in source illustrations, software and reference works remain with
+their respective holders. See NOTICE.txt for third-party notices.
+
+Translation assistance (edited outputs only, no models distributed):
+HPLT, translate-en-{be,kk,uz}-v2.0-hplt_opus, CC BY 4.0
+https://huggingface.co/HPLT  https://creativecommons.org/licenses/by/4.0/
+Argos Translate, OPUS-MT and MADLAD-400. Training resources and models
+are not part of this package. Translations are available offline.
+
+Educational provenance. The 19 model exercises, sets 6-57-4 and 6-57-5,
+and laboratory box reconstructions use orientations and face indices from
+the university practical materials of E. N. Zavyalov. The 40 review topics
+follow the examination syllabus "Кристаллография и минералогия. Часть 1".
+References include "Кристаллология" and "Минералы в земной коре".
+Construction from indices and independent computations do not transfer
+rights in an underlying selection, text, illustration or teaching guide.
