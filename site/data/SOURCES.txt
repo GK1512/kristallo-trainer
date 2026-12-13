@@ -60,11 +60,10 @@ The practice tasks use mathematical relations and standard notation.
 Rights in source illustrations, software and reference works remain with
 their respective holders. See NOTICE.txt for third-party notices.
 
-Translation assistance (edited outputs only, no models distributed):
+Language resources, adapted for this application:
 HPLT, translate-en-{be,kk,uz}-v2.0-hplt_opus, CC BY 4.0
 https://huggingface.co/HPLT  https://creativecommons.org/licenses/by/4.0/
-Argos Translate, OPUS-MT and MADLAD-400. Training resources and models
-are not part of this package. Translations are available offline.
+Translations are available offline.
 
 Educational provenance. The 19 model exercises, sets 6-57-4 and 6-57-5,
 and laboratory box reconstructions use orientations and face indices from
