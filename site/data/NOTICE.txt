@@ -1,3 +1,18 @@
+Android · Apache License 2.0
+AndroidX (Android Open Source Project)
+Kotlin and kotlinx.coroutines (JetBrains and contributors)
+Apache Cordova Android
+
+Apache Cordova
+Copyright 2015-2020 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+The Apache License 2.0 text is included under lib/material/LICENSE.
+
+--------------------
+
 @capacitor/core 8.6.0 (MIT)
 
 MIT License

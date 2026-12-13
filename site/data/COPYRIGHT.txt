@@ -1,0 +1,29 @@
+© 2026 GK1512. Все права на оригинальные материалы сохранены.
+
+«Кристалло-тренер» — тренажёр по кристаллографии. Автор и правообладатель оригинальных материалов приложения — GK1512.
+
+Охрана распространяется на оригинальный программный код, оформление, значок, авторские тексты и иллюстрации, а также на творческий подбор и расположение учебных материалов. Для реконструкции моделей из комплектов 6-57-4 и 6-57-5 автор использовал собственные фотографии.
+
+Приложением можно пользоваться для личного обучения через официальные каналы распространения разработчика, в том числе GitHub Pages, GitHub Releases и RuStore.
+
+Для копирования, изменения, декомпиляции, повторной публикации, распространения, продажи и передачи приложения или его оригинальных материалов, а также для создания производных работ необходимо предварительное письменное разрешение правообладателя. Это условие не ограничивает использование, разрешённое законом или применимой лицензией.
+
+Научные факты, формулы, методы и общепринятые обозначения свободны от авторских притязаний разработчика. Права на сторонние материалы, библиотеки и шрифты остаются у их правообладателей. Источники и условия использования приведены в разделах «Источники данных» и «Лицензии».
+
+По вопросам использования материалов и авторских прав пишите на solovevK.M@yandex.com.
+
+---
+
+© 2026 GK1512. All rights reserved in the original material.
+
+Kristallo Trainer is a crystallography training app. GK1512 is the author and copyright holder of the app’s original material.
+
+Copyright covers the original code, design, icon, texts and illustrations, and the creative selection and arrangement of teaching materials. The author used their own photographs to reconstruct models from sets 6-57-4 and 6-57-5.
+
+Personal study is permitted through the developer’s official distribution channels, including GitHub Pages, GitHub Releases and RuStore.
+
+Copying, modifying, decompiling, republishing, distributing, selling or transferring the app or its original material, or creating derivative works, requires the copyright holder’s prior written permission. This condition does not restrict uses permitted by law or by an applicable licence.
+
+The developer claims no copyright in scientific facts, formulas, methods or standard notation. Third-party materials, libraries and fonts remain subject to their respective rights and licences. See Data sources and Licences in the app for details.
+
+For permissions and copyright enquiries, contact solovevK.M@yandex.com.
