@@ -3058,7 +3058,7 @@ globalThis.KRISTALLO_TEXT={
  "Recent tests": "Neuere Tests",
  "Record the reading": "Aufzeichnen des Ablesevorgangs",
  "Reduce to whole numbers:": "Reduzieren Sie auf ganze Zahlen:",
- "Reference": "Nachschlagewerk",
+ "Reference": "Handbuch",
  "Reference scheme": "Referenzsystem",
  "Reflection in the plane perpendicular to the axis": "Reflexion in der Ebene senkrecht zur Achse",
  "Reflection in the plane ⊥ to the axis.": "Reflexion in der Ebene ⊥ zur Achse.",

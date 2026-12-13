@@ -1,4 +1,3 @@
 /*!
  * (C) Ionic http://ionicframework.com - MIT License
- */
-import{g as o}from"./p-CIGNaXM1.js";var n,i;!function(o){o.Unimplemented="UNIMPLEMENTED",o.Unavailable="UNAVAILABLE"}(n||(n={})),function(o){o.Body="body",o.Ionic="ionic",o.Native="native",o.None="none"}(i||(i={}));const t={getEngine(){const n=o();if(null==n?void 0:n.isPluginAvailable("Keyboard"))return n.Plugins.Keyboard},getResizeMode(){const o=this.getEngine();return(null==o?void 0:o.getResizeMode)?o.getResizeMode().catch((o=>{if(o.code!==n.Unimplemented)throw o})):Promise.resolve(void 0)}};export{t as K,i as a}
+ */import{g as o}from"./p-CIGNaXM1.js";var n,i;!(function(o2){o2.Unimplemented="UNIMPLEMENTED",o2.Unavailable="UNAVAILABLE"})(n||(n={})),(function(o2){o2.Body="body",o2.Ionic="ionic",o2.Native="native",o2.None="none"})(i||(i={}));const t={getEngine(){const n2=o();if(null==n2?void 0:n2.isPluginAvailable("Keyboard"))return n2.Plugins.Keyboard},getResizeMode(){const o2=this.getEngine();return(null==o2?void 0:o2.getResizeMode)?o2.getResizeMode().catch((o3=>{if(o3.code!==n.Unimplemented)throw o3})):Promise.resolve(void 0)}};export{t as K,i as a};

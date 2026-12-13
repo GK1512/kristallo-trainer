@@ -1,4 +1,3 @@
 /*!
  * (C) Ionic http://ionicframework.com - MIT License
- */
-const n=(n,o)=>null!==o.closest(n),o=(n,o)=>"string"==typeof n&&n.length>0?Object.assign({"ion-color":!0,[`ion-color-${n}`]:!0},o):o,r=n=>{const o={};return(n=>void 0!==n?(Array.isArray(n)?n:n.split(" ")).filter((n=>null!=n)).map((n=>n.trim())).filter((n=>""!==n)):[])(n).forEach((n=>o[n]=!0)),o},t=/^[a-z][a-z0-9+\-.]*:/,l=async(n,o,r,l)=>{if(null!=n&&"#"!==n[0]&&!t.test(n)){const t=document.querySelector("ion-router");if(t)return null!=o&&o.preventDefault(),t.push(n,r,l)}return!1};export{o as c,r as g,n as h,l as o}
+ */const n=(n2,o2)=>null!==o2.closest(n2),o=(n2,o2)=>"string"==typeof n2&&n2.length>0?Object.assign({"ion-color":true,[`ion-color-${n2}`]:true},o2):o2,r=n2=>{const o2={};return(n3=>void 0!==n3?(Array.isArray(n3)?n3:n3.split(" ")).filter((n4=>null!=n4)).map((n4=>n4.trim())).filter((n4=>""!==n4)):[])(n2).forEach((n3=>o2[n3]=true)),o2},t=/^[a-z][a-z0-9+\-.]*:/,l=async(n2,o2,r2,l2)=>{if(null!=n2&&"#"!==n2[0]&&!t.test(n2)){const t2=document.querySelector("ion-router");if(t2)return null!=o2&&o2.preventDefault(),t2.push(n2,r2,l2)}return false};export{o as c,r as g,n as h,l as o};
