@@ -1,4 +1,5 @@
 globalThis.KRISTALLO_TEXT={
+ "Self-check": "理解度チェック",
  "# coincidences": "# コイン",
  "# coincidences per turn": "# ターンごとのコイン",
  "# equilateral triangles": "# 横の三角形",

@@ -33,6 +33,6 @@
   }
   main.prepend(copy);
   const local=home.cloneNode(false);local.href='#translation';
-  local.textContent=new Intl.DisplayNames([language],{type:'language'}).of(language);
+  local.textContent=typeof Intl.DisplayNames==='function'?new Intl.DisplayNames([language],{type:'language'}).of(language):language.toUpperCase();
   links.prepend(local);
 })();

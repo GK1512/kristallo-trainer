@@ -1,4 +1,5 @@
 globalThis.KRISTALLO_TEXT={
+ "Self-check": "自测",
  "# coincidences": "# 巧合",
  "# coincidences per turn": "# 偶然性( 转弯)",
  "# equilateral triangles": "# 等边三角形",

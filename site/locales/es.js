@@ -1,4 +1,5 @@
 globalThis.KRISTALLO_TEXT={
+ "Self-check": "Autoevaluación",
  "Reset": "Restablecer",
  "# coincidences": "# coincidencias",
  "# coincidences per turn": "# coincidencias por turno",

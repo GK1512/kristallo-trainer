@@ -1,4 +1,5 @@
 globalThis.KRISTALLO_TEXT={
+ "Self-check": "Autoévaluation",
  "# coincidences": "# coïncidences",
  "# coincidences per turn": "# coïncidences par tour",
  "# equilateral triangles": "# triangles équilatérals",
